@@ -60,23 +60,6 @@ project/
 ├── yolov5/
 ├── requirements.txt
 └── README.md
-▶️ Kurulum
-
-Projeyi klonlayın:
-
-git clone https://github.com/osmannorsun/Driver-Fatigue-Detection-System.git
-
-Gerekli kütüphaneleri yükleyin:
-
-pip install -r requirements.txt
-
-Uygulamayı çalıştırın:
-
-python app.py
-
-Tarayıcıdan açın:
-
-http://127.0.0.1:5000
 
 📌 Olası Kullanım Alanları
 
