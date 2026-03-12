@@ -64,7 +64,7 @@ project/
 
 Projeyi klonlayın:
 
-git clone https://github.com/kullaniciadi/drowsiness-detection.git
+git clone https://github.com/osmannorsun/Driver-Fatigue-Detection-System.git
 
 Gerekli kütüphaneleri yükleyin:
 
